@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Для двоих игры — Мипл</title>
+  <link rel="icon" href="assets/img/logo-mark.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@600;700&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__row">
+      <a class="logo" href="index.html"><img src="assets/img/logo-mark.svg" alt="" width="36" height="36">Мипл</a>
+      <nav class="nav" aria-label="Основная навигация"><a href="index.html">Главная</a><a href="games.html">Игры</a><a href="events.html">События</a><a href="about.html">О клубе</a><a href="contacts.html">Контакты</a></nav>
+      <a class="btn btn--accent header__cta" href="contacts.html">Записаться</a>
+      <button class="icon-btn" type="button" data-menu-open aria-label="Открыть меню"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <dialog class="menu" aria-label="Меню">
+    <div class="menu__top">
+      <a class="logo" href="index.html"><img src="assets/img/logo-mark.svg" alt="" width="36" height="36">Мипл</a>
+      <button class="icon-btn" type="button" data-menu-close aria-label="Закрыть меню">×</button>
+    </div>
+    <nav><a href="index.html">Главная</a><a href="games.html">Игры</a><a href="events.html">События</a><a href="about.html">О клубе</a><a href="contacts.html">Контакты</a></nav>
+    <a class="btn btn--accent" href="contacts.html">Записаться на вечер</a>
+  </dialog>
+
+  <main>
+    <section class="page-title">
+      <div class="container">
+        <span class="eyebrow">Каталог</span>
+        <h1>Игры клуба</h1>
+        <p>Выбирайте игру по настроению: у нас есть тихие семейные партии, шумные вечеринки и тяжёлые стратегии.</p>
+      </div>
+    </section>
+
+    <nav class="container filters" aria-label="Категории игр"><a class="chip" href="games.html">Все</a><a class="chip" href="games-family.html">Семейные</a><a class="chip" href="games-strategy.html">Стратегии</a><a class="chip" href="games-party.html">Вечеринки</a><a class="chip" href="games-detective.html">Детективные</a><a class="chip" href="games-duo.html" aria-current="page">Для двоих</a></nav>
+
+    <section class="catalog">
+      <div class="container">
+        <h2 class="sr-only">Список игр</h2>
+        <div class="cards">
+        <a class="card card--wide" href="game-carcassonne.html">
+          <div class="art art--teal">
+            <img class="art__blob" src="assets/img/card-blob.svg" alt="" width="190" height="190">
+            <img class="art__die1" src="assets/img/die-white.svg" alt="" width="84" height="84">
+            <img class="art__die2" src="assets/img/die-yellow.svg" alt="" width="48" height="48">
+          </div>
+          <div class="card__body">
+            <h3>Каркассон</h3>
+            <ul class="card__meta"><li>2–5 игроков</li><li>35 мин</li></ul>
+            <p>Строим средневековый город из плиток и расставляем подданных.</p>
+          </div>
+        </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="banner-section">
+      <div class="container">
+        <div class="banner">
+          <div>
+            <h2 class="h2">Не нашли свою игру?</h2>
+            <p>Подскажите, во что хотите сыграть, — мы постараемся привезти её в клуб к следующему вечеру.</p>
+          </div>
+          <a class="btn btn--ink" href="contacts.html">Предложить игру</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a class="logo" href="index.html"><img src="assets/img/logo-mark.svg" alt="" width="36" height="36">Мипл</a>
+          <p>Настольные игры, живые вечера и хорошая компания в самом центре города.</p>
+        </div>
+        <nav aria-label="Навигация в подвале">
+          <h2>Навигация</h2>
+          <ul><li><a href="index.html">Главная</a></li><li><a href="games.html">Игры</a></li><li><a href="events.html">События</a></li><li><a href="about.html">О клубе</a></li><li><a href="contacts.html">Контакты</a></li></ul>
+        </nav>
+        <div>
+          <h2>Контакты</h2>
+          <ul>
+            <li>Минск, ул. Октябрьская, 16</li>
+            <li>Ежедневно 14:00 — 00:00</li>
+            <li><a href="tel:+375290000000">+375 29 000-00-00</a></li>
+            <li><a href="mailto:hello@mipl.club">hello@mipl.club</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer__copy">© 2026 Клуб настольных игр «Мипл». Учебный проект.</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/menu.js"></script>
+</body>
+</html>

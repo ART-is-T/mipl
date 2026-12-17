@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>События клуба — Мипл</title>
+  <link rel="icon" href="assets/img/logo-mark.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@600;700&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__row">
+      <a class="logo" href="index.html"><img src="assets/img/logo-mark.svg" alt="" width="36" height="36">Мипл</a>
+      <nav class="nav" aria-label="Основная навигация"><a href="index.html">Главная</a><a href="games.html">Игры</a><a href="events.html">События</a><a href="about.html">О клубе</a><a href="contacts.html">Контакты</a></nav>
+      <a class="btn btn--accent header__cta" href="contacts.html">Записаться</a>
+      <button class="icon-btn" type="button" data-menu-open aria-label="Открыть меню"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <dialog class="menu" aria-label="Меню">
+    <div class="menu__top">
+      <a class="logo" href="index.html"><img src="assets/img/logo-mark.svg" alt="" width="36" height="36">Мипл</a>
+      <button class="icon-btn" type="button" data-menu-close aria-label="Закрыть меню">×</button>
+    </div>
+    <nav><a href="index.html">Главная</a><a href="games.html">Игры</a><a href="events.html">События</a><a href="about.html">О клубе</a><a href="contacts.html">Контакты</a></nav>
+    <a class="btn btn--accent" href="contacts.html">Записаться на вечер</a>
+  </dialog>
+
+  <main>
+    <section class="page-title">
+      <div class="container">
+        <span class="eyebrow">Афиша</span>
+        <h1>События клуба</h1>
+        <p>Турниры, тематические вечера и встречи для новичков. Выберите дату и запишитесь — мест на столах немного.</p>
+      </div>
+    </section>
+
+    <section class="event-list">
+      <div class="container">
+        <h2 class="sr-only">Расписание</h2>
+        <div class="events">
+        <article class="event">
+          <div class="event__date"><b>12</b><span>ДЕК</span></div>
+          <div class="event__text">
+            <div class="event__heading"><h3>Вечер классики: Каркассон и друзья</h3><p class="event__when">Пт · 19:00 · Вход свободный</p></div>
+            <p class="event__desc">Разбираем правила, собираем столы и играем до закрытия. Новичкам помогут наши ведущие.</p>
+          </div>
+          <a class="btn btn--outline" href="contacts.html">Записаться</a>
+        </article>
+        <article class="event">
+          <div class="event__date"><b>14</b><span>ДЕК</span></div>
+          <div class="event__text">
+            <div class="event__heading"><h3>Турнир по «Кодовым именам»</h3><p class="event__when">Вс · 17:00 · 8 команд</p></div>
+            <p class="event__desc">Командный турнир на вылет. Призы от партнёров клуба и звание главного шпиона.</p>
+          </div>
+          <a class="btn btn--outline" href="contacts.html">Записаться</a>
+        </article>
+        <article class="event">
+          <div class="event__date"><b>19</b><span>ДЕК</span></div>
+          <div class="event__text">
+            <div class="event__heading"><h3>Ночь Мафии</h3><p class="event__when">Сб · 20:00 · До 30 гостей</p></div>
+            <p class="event__desc">Несколько партий подряд с опытным ведущим. Роли, интриги и чай до поздней ночи.</p>
+          </div>
+          <a class="btn btn--outline" href="contacts.html">Записаться</a>
+        </article>
+        <article class="event">
+          <div class="event__date"><b>27</b><span>ДЕК</span></div>
+          <div class="event__text">
+            <div class="event__heading"><h3>Новогодний бранч с играми</h3><p class="event__when">Вс · 12:00 · Для всей семьи</p></div>
+            <p class="event__desc">Завтрак, настолки и праздничное настроение для взрослых и детей.</p>
+          </div>
+          <a class="btn btn--outline" href="contacts.html">Записаться</a>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="banner-section">
+      <div class="container">
+        <div class="banner">
+          <div>
+            <h2 class="h2">Хотите свой вечер?</h2>
+            <p>Проведём день рождения, корпоратив или турнир для вашей компании: стол, игры и ведущий включены.</p>
+          </div>
+          <a class="btn btn--ink" href="contacts.html">Оставить заявку</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a class="logo" href="index.html"><img src="assets/img/logo-mark.svg" alt="" width="36" height="36">Мипл</a>
+          <p>Настольные игры, живые вечера и хорошая компания в самом центре города.</p>
+        </div>
+        <nav aria-label="Навигация в подвале">
+          <h2>Навигация</h2>
+          <ul><li><a href="index.html">Главная</a></li><li><a href="games.html">Игры</a></li><li><a href="events.html">События</a></li><li><a href="about.html">О клубе</a></li><li><a href="contacts.html">Контакты</a></li></ul>
+        </nav>
+        <div>
+          <h2>Контакты</h2>
+          <ul>
+            <li>Минск, ул. Октябрьская, 16</li>
+            <li>Ежедневно 14:00 — 00:00</li>
+            <li><a href="tel:+375290000000">+375 29 000-00-00</a></li>
+            <li><a href="mailto:hello@mipl.club">hello@mipl.club</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="footer__copy">© 2026 Клуб настольных игр «Мипл». Учебный проект.</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/menu.js"></script>
+</body>
+</html>
